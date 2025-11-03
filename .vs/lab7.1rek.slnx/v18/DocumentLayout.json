@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NitroPC\\Desktop\\Student\\lab7.1rek\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA3FBEF9-FA23-4194-A27F-F22A68CFBDC1}|lab7.1rek\\lab7.1rek.vcxproj|C:\\Users\\NitroPC\\Desktop\\Student\\lab7.1rek\\lab7.1rek\\lab7.1rek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CA3FBEF9-FA23-4194-A27F-F22A68CFBDC1}|lab7.1rek\\lab7.1rek.vcxproj|solutionrelative:lab7.1rek\\lab7.1rek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|C:\\Users\\NitroPC\\Desktop\\Student\\lab7.1rek\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|solutionrelative:UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "C:\\Users\\NitroPC\\Desktop\\Student\\lab7.1rek\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "C:\\Users\\NitroPC\\Desktop\\Student\\lab7.1rek\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-03T18:54:05.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab7.1rek.cpp",
+              "DocumentMoniker": "C:\\Users\\NitroPC\\Desktop\\Student\\lab7.1rek\\lab7.1rek\\lab7.1rek.cpp",
+              "RelativeDocumentMoniker": "lab7.1rek\\lab7.1rek.cpp",
+              "ToolTip": "C:\\Users\\NitroPC\\Desktop\\Student\\lab7.1rek\\lab7.1rek\\lab7.1rek.cpp",
+              "RelativeToolTip": "lab7.1rek\\lab7.1rek.cpp",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAAAKYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-03T18:53:50.199Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
